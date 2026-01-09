@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Login -> Make Appointment -> Logout</description>
+   <name>Question No 4 - Kawan Lama Group</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d61bd577-1e43-41c2-bab4-fbd68de29474</testCaseGuid>
+</TestCaseEntity>
